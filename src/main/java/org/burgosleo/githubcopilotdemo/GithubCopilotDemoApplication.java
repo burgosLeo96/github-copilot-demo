@@ -6,10 +6,10 @@ import org.springframework.data.mongodb.repository.config.EnableMongoRepositorie
 
 @SpringBootApplication
 @EnableMongoRepositories
-public class GithubActionsDemoApplication {
+public class GithubCopilotDemoApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(GithubActionsDemoApplication.class, args);
+        SpringApplication.run(GithubCopilotDemoApplication.class, args);
     }
 
 }
