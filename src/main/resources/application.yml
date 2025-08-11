@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: github-copilot-demo
+  data:
+    mongodb:
+      username: ${MONGO_USERNAME:root}
+      password: ${MONGO_PASSWORD:root}
+      database: github_copilot_demo
+      host: ${MONGO_HOST:localhost}
+      port: ${MONGO_CONNECTION_PORT:27017}

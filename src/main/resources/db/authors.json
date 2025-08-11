@@ -1,0 +1,29 @@
+[
+  {
+    "_id": "author1",
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john.doe@example.com",
+    "bio": "A passionate writer focusing on technology and science.",
+    "dateOfBirth": "1980-05-15T00:00:00Z",
+    "socialMediaLinks": [
+      { "platform": "Twitter", "url": "https://twitter.com/johndoe" },
+      { "platform": "LinkedIn", "url": "https://linkedin.com/in/johndoe" }
+    ],
+    "expertiseAreas": ["Software Development", "Artificial Intelligence", "Technical Writing"],
+    "joinedDate": "2020-01-20T10:30:00Z"
+  },
+  {
+    "_id": "author2",
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "email": "jane.smith@example.com",
+    "bio": "Tech enthusiast and open source contributor.",
+    "dateOfBirth": "1985-08-22T00:00:00Z",
+    "socialMediaLinks": [
+      { "platform": "GitHub", "url": "https://github.com/janesmith" }
+    ],
+    "expertiseAreas": ["Open Source", "Cloud Computing"],
+    "joinedDate": "2019-03-15T09:00:00Z"
+  }
+]

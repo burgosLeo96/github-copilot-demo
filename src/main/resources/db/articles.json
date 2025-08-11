@@ -1,0 +1,75 @@
+[
+  {
+    "title": "Introduction to Spring Boot and MongoDB",
+    "content": "This article explores the basics of integrating Spring Boot with MongoDB...",
+    "authorId": "author1",
+    "publishedDate": "2023-10-26T14:00:00Z",
+    "lastUpdatedDate": "2023-10-27T09:15:00Z",
+    "tags": ["Spring Boot", "MongoDB", "Java", "REST API"],
+    "comments": [
+      {
+        "commenterName": "Alice",
+        "commentText": "Great article!",
+        "commentDate": "2023-10-26T15:30:00Z"
+      },
+      {
+        "commenterName": "Bob",
+        "commentText": "Very helpful for beginners.",
+        "commentDate": "2023-10-27T10:00:00Z"
+      }
+    ],
+    "status": "PUBLISHED"
+  },
+  {
+    "title": "Getting Started with Cloud Computing",
+    "content": "Cloud computing is transforming the tech industry...",
+    "authorId": "author2",
+    "publishedDate": "2024-01-15T10:00:00Z",
+    "lastUpdatedDate": "2024-01-16T11:00:00Z",
+    "tags": ["Cloud", "AWS", "Azure"],
+    "comments": [
+      {
+        "commenterName": "Sam",
+        "commentText": "Very informative.",
+        "commentDate": "2024-01-15T12:00:00Z"
+      }
+    ],
+    "status": "PUBLISHED"
+  },
+  {
+    "title": "Modern JavaScript Frameworks",
+    "content": "A comparison of React, Angular, and Vue...",
+    "authorId": "author3",
+    "publishedDate": "2023-12-05T09:00:00Z",
+    "lastUpdatedDate": "2023-12-06T10:00:00Z",
+    "tags": ["JavaScript", "React", "Angular", "Vue"],
+    "comments": [],
+    "status": "DRAFT"
+  },
+  {
+    "title": "Machine Learning Basics",
+    "content": "An introduction to machine learning concepts...",
+    "authorId": "author4",
+    "publishedDate": "2024-03-10T13:00:00Z",
+    "lastUpdatedDate": "2024-03-11T14:00:00Z",
+    "tags": ["Machine Learning", "AI", "Data Science"],
+    "comments": [
+      {
+        "commenterName": "Tom",
+        "commentText": "Loved the examples.",
+        "commentDate": "2024-03-10T15:00:00Z"
+      }
+    ],
+    "status": "PUBLISHED"
+  },
+  {
+    "title": "DevOps Best Practices",
+    "content": "How to implement DevOps in your organization...",
+    "authorId": "author5",
+    "publishedDate": "2024-02-20T16:00:00Z",
+    "lastUpdatedDate": "2024-02-21T17:00:00Z",
+    "tags": ["DevOps", "CI/CD", "Automation"],
+    "comments": [],
+    "status": "ARCHIVED"
+  }
+]
